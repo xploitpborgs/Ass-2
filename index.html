@@ -1,0 +1,797 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MYRA&#39;S FASH — Yaba, Lagos Fashion Boutique</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#54061C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#721F31',
+        'light-on-primary-container': '#F78798',
+        'light-secondary': '#296A45',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AEF2C2',
+        'light-on-secondary-container': '#30704B',
+        'light-tertiary': '#002F19',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004829',
+        'light-on-tertiary-container': '#78B78E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FDF9F4',
+        'light-surface-dim': '#DDD9D5',
+        'light-surface-bright': '#FDF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E6E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F8DCDE',
+        'light-on-surface-variant': '#554244',
+        'light-outline': '#887274',
+        'light-outline-variant': '#DAC0C2',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EB',
+        'light-inverse-primary': '#FFB2BB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2BB',
+        'dark-on-primary': '#601024',
+        'dark-primary-container': '#721F31',
+        'dark-on-primary-container': '#F78798',
+        'dark-secondary': '#92D5A8',
+        'dark-on-secondary': '#00391E',
+        'dark-secondary-container': '#09522F',
+        'dark-on-secondary-container': '#81C397',
+        'dark-tertiary': '#95D5AB',
+        'dark-on-tertiary': '#00391F',
+        'dark-tertiary-container': '#004829',
+        'dark-on-tertiary-container': '#78B78E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141311',
+        'dark-on-background': '#E6E2DD',
+        'dark-surface': '#141311',
+        'dark-surface-dim': '#141311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0F0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2B2A27',
+        'dark-surface-container-highest': '#363532',
+        'dark-on-surface': '#E6E2DD',
+        'dark-surface-variant': '#554244',
+        'dark-on-surface-variant': '#DAC0C2',
+        'dark-outline': '#A28B8D',
+        'dark-outline-variant': '#554244',
+        'dark-inverse-surface': '#E6E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#9C3F50',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-light-surface relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary px-page-margin py-2 text-center">
+      <p data-design-text-token="label-md" class="font-label text-label-md tracking-wide">
+        Same-Day Lagos Delivery • Free Yaba Boutique Pickup
+      </p>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-3 flex items-center justify-between gap-3">
+      <button id="menu-open-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+
+      <a href="#top" class="flex flex-col items-center">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tracking-tight leading-none">MYRA’S FASH</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase tracking-widest">Yaba, Lagos</span>
+      </a>
+
+      <a id="bag-open-btn" href="../bag-checkout/BagCheckout.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+        <span id="bag-count" data-design-text-token="label-md" class="font-label text-label-md absolute -top-1 -right-1 w-5 h-5 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center tabular-nums">1</span>
+      </a>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col gap-section pb-10">
+
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden">
+        <div class="relative aspect-[3/4] w-full bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQ2RqfgADOBl2n75NB389KAr00YnjW_hedr9nHF-DQseIzYCvaI_4ORvZPM1bNiDX3FlbKyQ1IMqctE6lfe_YiKexYowaBOGYDkZlXPgbywBHBkG-30yVaMje9fl9lHb2g9YTlc2kf8vuRbQ1FWvxxz5uZpj2tKTg9aMfMwTdyaTX-CTe1Je7K6LyLN9gNDRZ5wNbvV06tZv20676lxWhkrdIaQS8mUrjSJguk1R7SAxXh1VE57sPOjKlITA" alt="Woman in a flowing burgundy silk-blend dress from MYRA&#39;S FASH Lagos" class="w-full h-full object-cover object-top">
+          <div class="absolute inset-0 bg-gradient-to-t from-light-scrim/90 via-light-scrim/60 to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 p-gutter-xl flex flex-col gap-3 text-light-on-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-on-primary">
+              New Season Drop • Yaba, Lagos
+            </span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-primary text-balance">
+              Effortless Style, Curated for Lagos
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-surface-container-low text-pretty max-w-prose">
+              Breathable dresses, tailored sets, and everyday accessories handpicked for modern wardrobes.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#collections" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3 transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Now</span>
+              </a>
+              <a href="#whatsapp-order" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary text-light-on-secondary px-5 py-3 transition-colors duration-state-change ease-state-change hover:bg-light-tertiary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">WhatsApp Order</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Value Strip -->
+      <section class="px-page-margin">
+        <div class="grid grid-cols-3 gap-2 rounded-lg bg-light-surface-container-low p-3 border border-light-outline-variant/40 text-center">
+          <div class="flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Same-Day Lagos</span>
+          </div>
+          <div class="flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">storefront</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Yaba Pickup</span>
+          </div>
+          <div class="flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Easy Exchange</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collections & Filterable Product Catalog -->
+      <section id="collections" class="flex flex-col gap-4">
+        <div class="px-page-margin flex items-center justify-between gap-2">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-primary">Curated Edit</span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">New Arrivals</h2>
+          </div>
+          <span id="product-count" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">6 pieces</span>
+        </div>
+
+        <!-- Horizontal Filter Chips -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar px-page-margin pb-1" role="tablist" aria-label="Filter fashion collections">
+          <button data-filter="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-4 py-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">All</span>
+          </button>
+          <button data-filter="new" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface px-4 py-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">New Arrivals</span>
+          </button>
+          <button data-filter="women" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface px-4 py-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Women’s</span>
+          </button>
+          <button data-filter="men" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface px-4 py-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Men’s</span>
+          </button>
+          <button data-filter="dresses" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface px-4 py-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Dresses &amp; Tops</span>
+          </button>
+          <button data-filter="trousers" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface px-4 py-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Trousers &amp; Skirts</span>
+          </button>
+          <button data-filter="accessories" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface px-4 py-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Accessories</span>
+          </button>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="px-page-margin grid grid-cols-2 gap-gutter-md items-stretch">
+
+          <!-- Product 1 -->
+          <article data-category="new women dresses" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 overflow-hidden flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html?item=zuri" class="relative aspect-[3/4] bg-light-surface-container overflow-hidden block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGAMZMIHooLanK_CfX6lNTTbGcXWYyk647q_ePzAXGW2gqlFZAfBGUlfg851xRgn6yvDCgqp6mj7D_lMPzIx1JPVpSUAn-KyBt0RQ-a_kEDdH7DEuwkc0hUv8HkvAyJfuTTnHDhCqy-7dLXsNE3aQYr6Tctjqqti8fVXjVXrOw1dIf1bXULW77eDSg5l15wLr54wHYWdvYyYSReavGYgnvI04KGU0iuAumvFUyiLuGy4PdYLSYcBUWhBUg8oes" alt="Zuri Burgundy Wrap Midi Dress" class="w-full h-full object-cover object-top">
+              <span data-design-text-token="label-md" class="font-label text-label-md absolute top-2 left-2 rounded-full bg-light-primary text-light-on-primary px-2.5 py-0.5">New</span>
+            </a>
+            <header class="p-3 pb-1 flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-snug">Zuri Burgundy Wrap Dress</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">₦34,500</p>
+            </header>
+            <div class="px-3 pb-2">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sizes: S, M, L, XL</p>
+            </div>
+            <footer class="p-3 pt-1 mt-auto">
+              <button type="button" data-quick-view="zuri" class="w-full rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 py-2 px-3 transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Select Size</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-category="new women trousers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 overflow-hidden flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html?item=linen" class="relative aspect-[3/4] bg-light-surface-container overflow-hidden block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7HO8ksu1vrJ1QpHR7Xn1klJy81GhUszquURCWmXn0SNG2uaFZWsc1EdpMI7mSAvBnx9uw--ApJU0ZppGGVQ69U_-JfZKfP7h0sJhTx3CnfbYexDXGxNJgvcxynOcmI2Xa5IXGYnhy7HQB2L7LgVOXF7se1uCdpn2uV0DhsEROAnIlnQ-WD-_FU78VMh4WpYKNytVB0OlXruQZ-GAmCQE59CoRQg8cYlDIqXZZGrb4yj8xLhoi9IMA8uRYk57ikA" alt="Yaba Cream Linen Two-Piece Set" class="w-full h-full object-cover object-top">
+              <span data-design-text-token="label-md" class="font-label text-label-md absolute top-2 left-2 rounded-full bg-light-secondary text-light-on-secondary px-2.5 py-0.5">Best Seller</span>
+            </a>
+            <header class="p-3 pb-1 flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-snug">Yaba Cream Linen Set</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">₦38,000</p>
+            </header>
+            <div class="px-3 pb-2">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sizes: XS, S, M, L</p>
+            </div>
+            <footer class="p-3 pt-1 mt-auto">
+              <button type="button" data-quick-view="linen" class="w-full rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 py-2 px-3 transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Select Size</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-category="new men" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 overflow-hidden flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html?item=kola" class="relative aspect-[3/4] bg-light-surface-container overflow-hidden block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7aqM7B_3kVQ5gNwljl--FjL27l4elU-6OLH2lfP7su4ZQ2sLUxiwhulADsKVb0Sl-t9dkMX3IS0rnF5WJN5TtGhC3h9Pzb8XAw5qRKxxWNSK469S87ZaGlVU24bXBEfzH4duKRJ1GFtCyq2t0KgqdeQkaog28NBbqm6JT5oyyvsBG56OTncTtvBZefihKgTJ0cdXzyte1ut7WXqeAnXe4SB73BMsxk-s9wGbKGzAZ1NsJkAwxkZCT4A" alt="Kola Chocolate Structured Shirt" class="w-full h-full object-cover object-top">
+              <span data-design-text-token="label-md" class="font-label text-label-md absolute top-2 left-2 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface px-2.5 py-0.5">Men’s</span>
+            </a>
+            <header class="p-3 pb-1 flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-snug">Kola Structured Shirt</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">₦26,500</p>
+            </header>
+            <div class="px-3 pb-2">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sizes: M, L, XL, XXL</p>
+            </div>
+            <footer class="p-3 pt-1 mt-auto">
+              <button type="button" data-quick-view="kola" class="w-full rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 py-2 px-3 transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Select Size</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-category="women trousers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 overflow-hidden flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html?item=amara" class="relative aspect-[3/4] bg-light-surface-container overflow-hidden block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiGcHH5UeZNrywnjlnq5qdSIosksv6z6qmD1inOBV6BGiG3djON4xgiUmNlKULOAE2lQ_Nr5V6cPUh9CkIBky0tjfGm1NyIfCDKCMNDuuCOopm8kvSUkkkCK4kN45ZseL_YiI3avY32GIibeHmSbKWTapvZO_ItinsXQmHi96Ye7b7BPswcq5Dm9YNpNwocXuYoQo_ISDAHDpNcY3Uc_KEI_Un1OmDfxwttFw3qzjo3O7W2JA3WZrBEZ8ZCak" alt="Amara Champagne Pleated Skirt" class="w-full h-full object-cover object-top">
+            </a>
+            <header class="p-3 pb-1 flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-snug">Amara Pleated Midi Skirt</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">₦24,000</p>
+            </header>
+            <div class="px-3 pb-2">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sizes: S, M, L</p>
+            </div>
+            <footer class="p-3 pt-1 mt-auto">
+              <button type="button" data-quick-view="amara" class="w-full rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 py-2 px-3 transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Select Size</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 5 -->
+          <article data-category="women dresses" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 overflow-hidden flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html?item=sade" class="relative aspect-[3/4] bg-light-surface-container overflow-hidden block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAju93Wajtji-JKoBSR5En92SHAjWWrYn0tIk70r0y4ULOy0AP3pqMI0WOrQqh-4athnpvsey6THeVWIXCrbGOxxZCUMHRqlwPzKBFzUQI-7gN-FCSe-B2hbMtJszmxKD3YckyC-MsURCDFqxcpYZPvkI7Tf54Q8b8lx0SsYgmgm5jdCeyPN1eVrgoITXr07Ma-NXiNFndWCkitaCeY9OyQlbcyafJ-Cx1d5JVyCSIm7TRo7OMgywrQ8U" alt="Sade Forest Satin Blouse" class="w-full h-full object-cover object-top">
+            </a>
+            <header class="p-3 pb-1 flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-snug">Sade Satin Draped Blouse</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">₦21,500</p>
+            </header>
+            <div class="px-3 pb-2">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sizes: S, M, L, XL</p>
+            </div>
+            <footer class="p-3 pt-1 mt-auto">
+              <button type="button" data-quick-view="sade" class="w-full rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 py-2 px-3 transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Select Size</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 6 -->
+          <article data-category="new accessories" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/40 overflow-hidden flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html?item=tote" class="relative aspect-[3/4] bg-light-surface-container overflow-hidden block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrARP39rkLXd7CmeYE8GkTVkNA2Yb6ryBU0FeGco81aDgt1wJ6-jYO2tZ5Kkb0kdXTJe2E6I8fBs0aIME4j48HbyYZCV9BJQOgnZDLDkAYMRm3z7Qq1vsi78ew4_L-icIgSL1o-Jlys24bUqstn6Mlpcr5T6vqGEy-a3WpPH2rYHlf67SPYpZMVPNhUd-OJ84yRFB6S0ZRKiQZNM8kHB1dk4ylmbugswt9F8F5idbl9ln3PvRepptItz1WZhsg" alt="Myra Burgundy Mini Tote Bag" class="w-full h-full object-cover object-center">
+              <span data-design-text-token="label-md" class="font-label text-label-md absolute top-2 left-2 rounded-full bg-light-secondary text-light-on-secondary px-2.5 py-0.5">Best Seller</span>
+            </a>
+            <header class="p-3 pb-1 flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-snug">Myra Burgundy Mini Tote</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">₦29,000</p>
+            </header>
+            <div class="px-3 pb-2">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">One Size • Vegan Leather</p>
+            </div>
+            <footer class="p-3 pt-1 mt-auto">
+              <button type="button" data-quick-view="tote" class="w-full rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/60 py-2 px-3 transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Quick View</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Shop by Category -->
+      <section class="px-page-margin flex flex-col gap-4">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-primary">Departments</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Shop by Category</h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button type="button" data-jump-filter="women" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="text-left rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 p-4 flex flex-col gap-1 transition-colors duration-state-change hover:bg-light-surface-variant">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Women’s Fashion</h3>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Dresses, sets &amp; blouses →</p>
+          </button>
+
+          <button type="button" data-jump-filter="men" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="text-left rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 p-4 flex flex-col gap-1 transition-colors duration-state-change hover:bg-light-surface-variant">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Men’s Fashion</h3>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Shirts &amp; tailored pants →</p>
+          </button>
+
+          <button type="button" data-jump-filter="dresses" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="text-left rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 p-4 flex flex-col gap-1 transition-colors duration-state-change hover:bg-light-surface-variant">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dresses &amp; Tops</h3>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">24 curated silhouettes →</p>
+          </button>
+
+          <button type="button" data-jump-filter="trousers" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="text-left rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 p-4 flex flex-col gap-1 transition-colors duration-state-change hover:bg-light-surface-variant">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Trousers &amp; Skirts</h3>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Pleated &amp; wide-leg →</p>
+          </button>
+
+          <button type="button" data-jump-filter="accessories" data-component-id="card-interactive-wide" data-component-type="card" data-component-variant="filled" class="col-span-2 text-left rounded-lg bg-light-surface-container-low border border-light-outline-variant/50 p-4 flex items-center justify-between transition-colors duration-state-change hover:bg-light-surface-variant">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Accessories &amp; Bags</h3>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Structured totes, scarves &amp; statement jewelry</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- About MYRA'S FASH -->
+      <section id="about" class="px-page-margin">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden">
+          <div class="aspect-[4/3] w-full bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDpIfpzsQW-pZ1KZFe9F5L9VjvpvdJXbjDkvXSjjzv9yUpMzr58jTHeNY7Sh6fllfGzb9nDsYQ5FXfEQBi6THT4bXjVjTt2nTZfh19zHnhwZHQrtiWlyj1rHQcdr2JW-2RUrY_qjOOdwV8H_6gCjajlog6ukju5aj3mHRZBXpUXYzYAWlFU01fNMwblETjbSNXVngJITMyUSQMmOZcfMM_mR911sGHCpBw5Kf3MgyNF_m3S7xZFf1rt7LIDa9Hc" alt="Inside MYRA&#39;S FASH boutique in Yaba, Lagos" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-xl flex flex-col gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-primary">Our Yaba Story</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+              Curated Wardrobe Staples from the Heart of Yaba
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Born on Herbert Macaulay Way, MYRA’S FASH selects breathable fabrics, flattering cuts, and timeless accessories priced fairly for Lagos professionals, creatives, and students. Every piece is quality-checked in-store before dispatch.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Testimonials -->
+      <section class="flex flex-col gap-4">
+        <div class="px-page-margin">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-primary">Community</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Loved Across Lagos</h2>
+        </div>
+
+        <div class="flex gap-gutter-md overflow-x-auto no-scrollbar px-page-margin">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="shrink-0 w-72 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 p-5 flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Toluwani A.</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Lekki Phase 1</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              “Ordered the Zuri Wrap Dress via WhatsApp at 11am and it arrived in Lekki before 4pm. The fabric drapes beautifully.”
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="shrink-0 w-72 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/50 p-5 flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Chinedu O.</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">Yaba</span>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              “Walked into the Yaba store for a birthday dinner outfit and left with two structured shirts. Super warm service.”
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Yaba Store Location & WhatsApp Contact -->
+      <section id="whatsapp-order" class="px-page-margin">
+        <div class="rounded-xl bg-light-surface-container border border-light-outline-variant/60 p-gutter-xl flex flex-col gap-4">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-secondary">Visit or Chat With Us</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Yaba Flagship &amp; Direct Order</h2>
+          </div>
+
+          <div class="flex flex-col gap-2.5 text-light-on-surface-variant">
+            <div class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">location_on</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md">42 Herbert Macaulay Way, Sabo, Yaba, Lagos</p>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">schedule</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md">Mon – Sat: 9:00 AM – 7:00 PM • Sun: 1:00 PM – 6:00 PM</p>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0" aria-hidden="true">call</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md tabular-nums">+234 809 412 8830</p>
+            </div>
+          </div>
+
+          <a href="https://wa.me/2348094128830?text=Hello%20MYRA%E2%80%99S%20FASH!%20I%E2%80%99d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary text-light-on-secondary px-6 py-3 transition-colors duration-state-change hover:bg-light-tertiary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Chat &amp; Order on WhatsApp</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Instagram / Social Gallery -->
+      <section class="px-page-margin flex flex-col gap-3">
+        <div class="flex items-baseline justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">@myrasfash.lagos</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Instagram Lookbook</span>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQ2RqfgADOBl2n75NB389KAr00YnjW_hedr9nHF-DQseIzYCvaI_4ORvZPM1bNiDX3FlbKyQ1IMqctE6lfe_YiKexYowaBOGYDkZlXPgbywBHBkG-30yVaMje9fl9lHb2g9YTlc2kf8vuRbQ1FWvxxz5uZpj2tKTg9aMfMwTdyaTX-CTe1Je7K6LyLN9gNDRZ5wNbvV06tZv20676lxWhkrdIaQS8mUrjSJguk1R7SAxXh1VE57sPOjKlITA" alt="Myra&#39;s Fash lookbook 1" class="aspect-square w-full object-cover rounded-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7HO8ksu1vrJ1QpHR7Xn1klJy81GhUszquURCWmXn0SNG2uaFZWsc1EdpMI7mSAvBnx9uw--ApJU0ZppGGVQ69U_-JfZKfP7h0sJhTx3CnfbYexDXGxNJgvcxynOcmI2Xa5IXGYnhy7HQB2L7LgVOXF7se1uCdpn2uV0DhsEROAnIlnQ-WD-_FU78VMh4WpYKNytVB0OlXruQZ-GAmCQE59CoRQg8cYlDIqXZZGrb4yj8xLhoi9IMA8uRYk57ikA" alt="Myra&#39;s Fash lookbook 2" class="aspect-square w-full object-cover rounded-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrARP39rkLXd7CmeYE8GkTVkNA2Yb6ryBU0FeGco81aDgt1wJ6-jYO2tZ5Kkb0kdXTJe2E6I8fBs0aIME4j48HbyYZCV9BJQOgnZDLDkAYMRm3z7Qq1vsi78ew4_L-icIgSL1o-Jlys24bUqstn6Mlpcr5T6vqGEy-a3WpPH2rYHlf67SPYpZMVPNhUd-OJ84yRFB6S0ZRKiQZNM8kHB1dk4ylmbugswt9F8F5idbl9ln3PvRepptItz1WZhsg" alt="Myra&#39;s Fash lookbook 3" class="aspect-square w-full object-cover rounded-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGAMZMIHooLanK_CfX6lNTTbGcXWYyk647q_ePzAXGW2gqlFZAfBGUlfg851xRgn6yvDCgqp6mj7D_lMPzIx1JPVpSUAn-KyBt0RQ-a_kEDdH7DEuwkc0hUv8HkvAyJfuTTnHDhCqy-7dLXsNE3aQYr6Tctjqqti8fVXjVXrOw1dIf1bXULW77eDSg5l15wLr54wHYWdvYyYSReavGYgnvI04KGU0iuAumvFUyiLuGy4PdYLSYcBUWhBUg8oes" alt="Myra&#39;s Fash lookbook 4" class="aspect-square w-full object-cover rounded-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7aqM7B_3kVQ5gNwljl--FjL27l4elU-6OLH2lfP7su4ZQ2sLUxiwhulADsKVb0Sl-t9dkMX3IS0rnF5WJN5TtGhC3h9Pzb8XAw5qRKxxWNSK469S87ZaGlVU24bXBEfzH4duKRJ1GFtCyq2t0KgqdeQkaog28NBbqm6JT5oyyvsBG56OTncTtvBZefihKgTJ0cdXzyte1ut7WXqeAnXe4SB73BMsxk-s9wGbKGzAZ1NsJkAwxkZCT4A" alt="Myra&#39;s Fash lookbook 5" class="aspect-square w-full object-cover rounded-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAju93Wajtji-JKoBSR5En92SHAjWWrYn0tIk70r0y4ULOy0AP3pqMI0WOrQqh-4athnpvsey6THeVWIXCrbGOxxZCUMHRqlwPzKBFzUQI-7gN-FCSe-B2hbMtJszmxKD3YckyC-MsURCDFqxcpYZPvkI7Tf54Q8b8lx0SsYgmgm5jdCeyPN1eVrgoITXr07Ma-NXiNFndWCkitaCeY9OyQlbcyafJ-Cx1d5JVyCSIm7TRo7OMgywrQ8U" alt="Myra&#39;s Fash lookbook 6" class="aspect-square w-full object-cover rounded-md">
+        </div>
+      </section>
+
+      <!-- FAQs -->
+      <section id="faqs" class="px-page-margin flex flex-col gap-3">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-primary">Help</span>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Frequently Asked</h2>
+        </div>
+
+        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-2">
+          <details name="faq-group" open class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 px-4 py-3">
+            <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">How fast is delivery in Lagos?</span>
+              <span class="material-symbols-outlined text-title-lg text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="pt-2.5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Orders confirmed before 2:00 PM qualify for same-day dispatch across Yaba, Surulere, Ikeja, Lekki, and Victoria Island. Outside Lagos takes 24–48 hours via DHL/GIGL.</p>
+            </div>
+          </details>
+
+          <details name="faq-group" class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 px-4 py-3">
+            <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Can I exchange a size if it doesn’t fit?</span>
+              <span class="material-symbols-outlined text-title-lg text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="pt-2.5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Yes — unworn items with tags attached can be exchanged within 7 days at our Yaba store or via rider swap.</p>
+            </div>
+          </details>
+
+          <details name="faq-group" class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 px-4 py-3">
+            <summary class="flex items-center justify-between gap-3 cursor-pointer list-none">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">What payment methods do you accept?</span>
+              <span class="material-symbols-outlined text-title-lg text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="pt-2.5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Instant bank transfer, debit cards via Paystack, and Pay-on-Delivery within Yaba and Mainland Lagos.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface px-page-margin py-8 flex flex-col gap-6">
+      <div class="flex flex-col gap-1">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md">MYRA’S FASH</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-surface-dim">42 Herbert Macaulay Way, Yaba, Lagos</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-inverse-primary">Shop</span>
+          <a href="#collections" data-design-text-token="body-md" class="font-body text-body-md hover:underline">New Arrivals</a>
+          <a href="#collections" data-design-text-token="body-md" class="font-body text-body-md hover:underline">Women &amp; Men</a>
+          <a href="#about" data-design-text-token="body-md" class="font-body text-body-md hover:underline">About Us</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-inverse-primary">Delivery</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Lagos: Same-Day (₦2,500)</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Nationwide: 1–2 Days</span>
+          <a href="#faqs" data-design-text-token="body-md" class="font-body text-body-md hover:underline">FAQs &amp; Returns</a>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-light-outline/30 flex items-center justify-between">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-surface-dim">© 2026 MYRA’S FASH</span>
+        <div class="flex items-center gap-4">
+          <a href="#whatsapp-order" data-design-text-token="label-md" class="font-label text-label-md hover:underline">WhatsApp</a>
+          <a href="#top" data-design-text-token="label-md" class="font-label text-label-md hover:underline">Instagram</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Quick View & Size Selection Sheet -->
+    <div id="quick-view-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/60 flex items-end justify-center">
+      <div class="w-full max-w-md bg-light-surface rounded-t-xl p-5 flex flex-col gap-4 border-t border-light-outline-variant">
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <h3 id="qv-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Zuri Burgundy Wrap Dress</h3>
+            <p id="qv-price" data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">₦34,500</p>
+          </div>
+          <button id="qv-close" type="button" aria-label="Close quick view" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <p id="qv-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          Tailored wrap silhouette in breathable silk-cotton blend. Ideal for Lagos brunch or work-to-dinner styling.
+        </p>
+
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Select Size</span>
+          <div id="qv-sizes" class="flex flex-wrap gap-2">
+            <button type="button" data-size="S" class="qv-size-btn rounded-sm border border-light-primary bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-md">S</button>
+            <button type="button" data-size="M" class="qv-size-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md">M</button>
+            <button type="button" data-size="L" class="qv-size-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md">L</button>
+            <button type="button" data-size="XL" class="qv-size-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md">XL</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 pt-1">
+          <button id="qv-add-bag" type="button" class="rounded-full bg-light-primary text-light-on-primary py-3 px-4 font-label text-label-lg">
+            Add to Bag
+          </button>
+          <a id="qv-wa-link" href="#" target="_blank" rel="noopener" class="rounded-full bg-light-secondary text-light-on-secondary py-3 px-4 font-label text-label-lg text-center">
+            Order WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide-Over Navigation Drawer -->
+    <div id="nav-drawer" class="hidden fixed inset-0 z-50 bg-light-scrim/60 flex justify-start">
+      <nav aria-label="Main navigation" class="w-72 max-w-[85%] bg-light-surface min-h-[884px] p-5 flex flex-col gap-6 border-r border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">MYRA’S FASH</span>
+          <button id="menu-close-btn" type="button" aria-label="Close menu" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <a href="#collections" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-on-surface">New Arrivals</a>
+          <a href="#collections" data-drawer-filter="women" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-on-surface">Women’s Fashion</a>
+          <a href="#collections" data-drawer-filter="men" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-on-surface">Men’s Fashion</a>
+          <a href="#collections" data-drawer-filter="dresses" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-on-surface">Dresses &amp; Tops</a>
+          <a href="#collections" data-drawer-filter="trousers" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-on-surface">Trousers &amp; Skirts</a>
+          <a href="#collections" data-drawer-filter="accessories" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-on-surface">Accessories</a>
+          <a href="#about" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-on-surface">About MYRA’S FASH</a>
+          <a href="#whatsapp-order" class="nav-link py-2 border-b border-light-outline-variant/40 font-title text-title-md text-light-secondary">Yaba Store &amp; WhatsApp</a>
+          <a href="#faqs" class="nav-link py-2 font-title text-title-md text-light-on-surface">FAQs &amp; Delivery</a>
+        </div>
+
+        <a href="../bag-checkout/BagCheckout.html" class="mt-auto w-full rounded-full bg-light-primary text-light-on-primary py-3 px-4 font-label text-label-lg text-center">
+          View Bag &amp; Checkout
+        </a>
+      </nav>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="fe52b48759a3a2b9===../../images/prod_burgundy_dress.jpg|||f6291821c9868be7===../../images/prod_cream_linen_set.jpg|||d2c74f34a4730321===../../images/prod_mens_shirt.jpg|||cb83384759394f09===../../images/prod_pleated_skirt.jpg|||8a639321618c50ec===../../images/prod_silk_blouse.jpg|||fdf9c362fdadece1===../../images/prod_leather_tote.jpg|||fe52b48759a3a2b9===../../images/prod_burgundy_dress.jpg">
+    (function () {
+      const products = {
+        zuri: { id: 'zuri', title: 'Zuri Burgundy Wrap Dress', price: '₦34,500', priceNum: 34500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDGAMZMIHooLanK_CfX6lNTTbGcXWYyk647q_ePzAXGW2gqlFZAfBGUlfg851xRgn6yvDCgqp6mj7D_lMPzIx1JPVpSUAn-KyBt0RQ-a_kEDdH7DEuwkc0hUv8HkvAyJfuTTnHDhCqy-7dLXsNE3aQYr6Tctjqqti8fVXjVXrOw1dIf1bXULW77eDSg5l15wLr54wHYWdvYyYSReavGYgnvI04KGU0iuAumvFUyiLuGy4PdYLSYcBUWhBUg8oes', desc: 'Tailored wrap silhouette in breathable silk-cotton blend. Ideal for Lagos brunch or work-to-dinner styling.', sizes: ['S', 'M', 'L', 'XL'] },
+        linen: { id: 'linen', title: 'Yaba Cream Linen Set', price: '₦38,000', priceNum: 38000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7HO8ksu1vrJ1QpHR7Xn1klJy81GhUszquURCWmXn0SNG2uaFZWsc1EdpMI7mSAvBnx9uw--ApJU0ZppGGVQ69U_-JfZKfP7h0sJhTx3CnfbYexDXGxNJgvcxynOcmI2Xa5IXGYnhy7HQB2L7LgVOXF7se1uCdpn2uV0DhsEROAnIlnQ-WD-_FU78VMh4WpYKNytVB0OlXruQZ-GAmCQE59CoRQg8cYlDIqXZZGrb4yj8xLhoi9IMA8uRYk57ikA', desc: 'Relaxed wide-leg trousers and structured sleeveless top in airy natural linen.', sizes: ['XS', 'S', 'M', 'L'] },
+        kola: { id: 'kola', title: 'Kola Structured Shirt', price: '₦26,500', priceNum: 26500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA7aqM7B_3kVQ5gNwljl--FjL27l4elU-6OLH2lfP7su4ZQ2sLUxiwhulADsKVb0Sl-t9dkMX3IS0rnF5WJN5TtGhC3h9Pzb8XAw5qRKxxWNSK469S87ZaGlVU24bXBEfzH4duKRJ1GFtCyq2t0KgqdeQkaog28NBbqm6JT5oyyvsBG56OTncTtvBZefihKgTJ0cdXzyte1ut7WXqeAnXe4SB73BMsxk-s9wGbKGzAZ1NsJkAwxkZCT4A', desc: 'Crisp chocolate-brown short-sleeve resort shirt crafted from heavyweight cotton.', sizes: ['M', 'L', 'XL', 'XXL'] },
+        amara: { id: 'amara', title: 'Amara Pleated Midi Skirt', price: '₦24,000', priceNum: 24000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCiGcHH5UeZNrywnjlnq5qdSIosksv6z6qmD1inOBV6BGiG3djON4xgiUmNlKULOAE2lQ_Nr5V6cPUh9CkIBky0tjfGm1NyIfCDKCMNDuuCOopm8kvSUkkkCK4kN45ZseL_YiI3avY32GIibeHmSbKWTapvZO_ItinsXQmHi96Ye7b7BPswcq5Dm9YNpNwocXuYoQo_ISDAHDpNcY3Uc_KEI_Un1OmDfxwttFw3qzjo3O7W2JA3WZrBEZ8ZCak', desc: 'Fluid champagne-beige satin pleats with an elasticated comfort waistband.', sizes: ['S', 'M', 'L'] },
+        sade: { id: 'sade', title: 'Sade Satin Draped Blouse', price: '₦21,500', priceNum: 21500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAAju93Wajtji-JKoBSR5En92SHAjWWrYn0tIk70r0y4ULOy0AP3pqMI0WOrQqh-4athnpvsey6THeVWIXCrbGOxxZCUMHRqlwPzKBFzUQI-7gN-FCSe-B2hbMtJszmxKD3YckyC-MsURCDFqxcpYZPvkI7Tf54Q8b8lx0SsYgmgm5jdCeyPN1eVrgoITXr07Ma-NXiNFndWCkitaCeY9OyQlbcyafJ-Cx1d5JVyCSIm7TRo7OMgywrQ8U', desc: 'Deep forest-green draped neckline blouse that pairs effortlessly with tailored trousers.', sizes: ['S', 'M', 'L', 'XL'] },
+        tote: { id: 'tote', title: 'Myra Burgundy Mini Tote', price: '₦29,000', priceNum: 29000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrARP39rkLXd7CmeYE8GkTVkNA2Yb6ryBU0FeGco81aDgt1wJ6-jYO2tZ5Kkb0kdXTJe2E6I8fBs0aIME4j48HbyYZCV9BJQOgnZDLDkAYMRm3z7Qq1vsi78ew4_L-icIgSL1o-Jlys24bUqstn6Mlpcr5T6vqGEy-a3WpPH2rYHlf67SPYpZMVPNhUd-OJ84yRFB6S0ZRKiQZNM8kHB1dk4ylmbugswt9F8F5idbl9ln3PvRepptItz1WZhsg', desc: 'Structured vegan-leather crossbody mini tote with brushed gold clasp.', sizes: ['One Size'] }
+      };
+
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.product-card');
+      const countEl = document.getElementById('product-count');
+
+      function applyFilter(filter) {
+        chips.forEach(c => {
+          const active = c.dataset.filter === filter;
+          c.setAttribute('aria-pressed', active ? 'true' : 'false');
+          c.classList.toggle('bg-light-primary', active);
+          c.classList.toggle('text-light-on-primary', active);
+          c.classList.toggle('bg-light-surface-container-lowest', !active);
+          c.classList.toggle('text-light-on-surface', !active);
+          c.classList.toggle('border', !active);
+          c.classList.toggle('border-light-outline-variant', !active);
+        });
+
+        let visible = 0;
+        cards.forEach(card => {
+          const cats = (card.dataset.category || '').split(' ');
+          const show = filter === 'all' || cats.includes(filter);
+          card.classList.toggle('hidden', !show);
+          if (show) visible++;
+        });
+        if (countEl) countEl.textContent = `${visible} ${visible === 1 ? 'piece' : 'pieces'}`;
+      }
+
+      chips.forEach(chip => chip.addEventListener('click', () => applyFilter(chip.dataset.filter)));
+
+      document.querySelectorAll('[data-jump-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          applyFilter(btn.dataset.jumpFilter);
+          document.getElementById('collections')?.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      const drawer = document.getElementById('nav-drawer');
+      document.getElementById('menu-open-btn')?.addEventListener('click', () => drawer?.classList.remove('hidden'));
+      document.getElementById('menu-close-btn')?.addEventListener('click', () => drawer?.classList.add('hidden'));
+      drawer?.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          if (link.dataset.drawerFilter) applyFilter(link.dataset.drawerFilter);
+          drawer.classList.add('hidden');
+        });
+      });
+
+      const modal = document.getElementById('quick-view-modal');
+      const qvTitle = document.getElementById('qv-title');
+      const qvPrice = document.getElementById('qv-price');
+      const qvDesc = document.getElementById('qv-desc');
+      const qvSizes = document.getElementById('qv-sizes');
+      const qvWaLink = document.getElementById('qv-wa-link');
+      const bagCountEl = document.getElementById('bag-count');
+      let selectedSize = 'S';
+      let currentItem = products.zuri;
+
+      function syncBagCount() {
+        try {
+          const saved = JSON.parse(sessionStorage.getItem('myras_bag') || '[]');
+          const total = Array.isArray(saved) && saved.length ? saved.reduce((s, i) => s + i.qty, 0) : 1;
+          if (bagCountEl) bagCountEl.textContent = String(total);
+        } catch (e) {}
+      }
+      syncBagCount();
+
+      function updateWaHref() {
+        const msg = encodeURIComponent(`Hello MYRA'S FASH! I'd like to order ${currentItem.title} (Size: ${selectedSize}).`);
+        qvWaLink.href = `https://wa.me/2348094128830?text=${msg}`;
+      }
+
+      document.querySelectorAll('[data-quick-view]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = products[btn.dataset.quickView];
+          if (!item) return;
+          currentItem = item;
+          qvTitle.textContent = item.title;
+          qvPrice.textContent = item.price;
+          qvDesc.textContent = item.desc;
+          selectedSize = item.sizes[0];
+          qvSizes.innerHTML = item.sizes.map((sz, i) => `
+            <button type="button" data-size="${sz}" class="qv-size-btn rounded-sm border ${i === 0 ? 'border-light-primary bg-light-primary text-light-on-primary' : 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface'} px-4 py-2 font-label text-label-md">${sz}</button>
+          `).join('');
+          qvSizes.querySelectorAll('.qv-size-btn').forEach(sb => {
+            sb.addEventListener('click', () => {
+              selectedSize = sb.dataset.size;
+              qvSizes.querySelectorAll('.qv-size-btn').forEach(b => {
+                const isSel = b === sb;
+                b.classList.toggle('border-light-primary', isSel);
+                b.classList.toggle('bg-light-primary', isSel);
+                b.classList.toggle('text-light-on-primary', isSel);
+                b.classList.toggle('border-light-outline-variant', !isSel);
+                b.classList.toggle('bg-light-surface-container-lowest', !isSel);
+                b.classList.toggle('text-light-on-surface', !isSel);
+              });
+              updateWaHref();
+            });
+          });
+          updateWaHref();
+          modal.classList.remove('hidden');
+        });
+      });
+
+      document.getElementById('qv-close')?.addEventListener('click', () => modal.classList.add('hidden'));
+      document.getElementById('qv-add-bag')?.addEventListener('click', () => {
+        try {
+          const saved = JSON.parse(sessionStorage.getItem('myras_bag') || '[]');
+          const bag = Array.isArray(saved) && saved.length ? saved : [
+            { id: 'zuri', title: 'Zuri Burgundy Wrap Dress', priceNum: 34500, size: 'M (UK 10–12)', qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDGAMZMIHooLanK_CfX6lNTTbGcXWYyk647q_ePzAXGW2gqlFZAfBGUlfg851xRgn6yvDCgqp6mj7D_lMPzIx1JPVpSUAn-KyBt0RQ-a_kEDdH7DEuwkc0hUv8HkvAyJfuTTnHDhCqy-7dLXsNE3aQYr6Tctjqqti8fVXjVXrOw1dIf1bXULW77eDSg5l15wLr54wHYWdvYyYSReavGYgnvI04KGU0iuAumvFUyiLuGy4PdYLSYcBUWhBUg8oes' }
+          ];
+          const existing = bag.find(b => b.id === currentItem.id && b.size === selectedSize);
+          if (existing) existing.qty++;
+          else bag.push({ id: currentItem.id, title: currentItem.title, priceNum: currentItem.priceNum, size: selectedSize, qty: 1, img: currentItem.img });
+          sessionStorage.setItem('myras_bag', JSON.stringify(bag));
+          syncBagCount();
+        } catch (e) {
+          if (bagCountEl) bagCountEl.textContent = String(Number(bagCountEl.textContent || '1') + 1);
+        }
+        modal.classList.add('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>
